@@ -276,10 +276,9 @@ This repository accompanies a suite of deliverables produced for the Graph Theor
 
 ## Authors
 
-- **Poojitha (Vineetha) Burugupalli** — School of Data Science and Analytics, Kennesaw State University  
+- **Vineetha Burugupalli** — School of Data Science and Analytics, Kennesaw State University  
   📧 vburugup@students.kennesaw.edu
-- **Nong Ming** — School of Data Science and Analytics, Kennesaw State University  
-  📧 nming@students.kennesaw.edu
+
 
 **Advisor:** Dr. Joe DeMaio · *Graph Theory, Spring 2026*
 
@@ -291,7 +290,7 @@ If you reference this work, please cite:
 
 ```bibtex
 @misc{burugupalli2026graphepidemic,
-  author       = {Burugupalli, Vineetha and Ming, Nong},
+  author       = {Burugupalli, Vineetha},
   title        = {Graph Structure and Epidemic Control:
                   Structural Transition and Targeted Intervention in Contact Networks},
   year         = {2026},
